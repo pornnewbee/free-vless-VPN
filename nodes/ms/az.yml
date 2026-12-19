@@ -15,7 +15,7 @@ dns:
   - tls://1.0.0.1:853
   - tls://dns.google:853
 proxies:
-- name: 自动优选
+- name: 自动优选-a
   server: cf.090227.xyz
   port: 2095
   client-fingerprint: randomized
@@ -28,8 +28,260 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi-7.whatcanisay.us.ci
-- name: 自动优选-1
+      Host: openapi.hyperspeed.dpdns.org
+- name: Cloudflare DNS-a
+  server: cloudflare-dns.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.hyperspeed.dpdns.org
+- name: Temu-a
+  server: www.temu.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.hyperspeed.dpdns.org
+- name: Cloudflare Docs-a
+  server: docs.cloudflare.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.hyperspeed.dpdns.org
+- name: itarmy.com.ua-a
+  server: itarmy.com.ua
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.hyperspeed.dpdns.org
+- name: Shopify-a
+  server: www.shopify.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.hyperspeed.dpdns.org
+- name: FBI-a
+  server: www.fbi.gov
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.hyperspeed.dpdns.org
+- name: WTO-a
+  server: www.wto.org
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.hyperspeed.dpdns.org
+- name: Epicgames-a
+  server: www.epicgames.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.hyperspeed.dpdns.org
+- name: Cloudflare Support-a
+  server: support.cloudflare.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.hyperspeed.dpdns.org
+- name: Cloudflare blog-a
+  server: blog.cloudflare.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.hyperspeed.dpdns.org
+- name: Cloudflare ns-a
+  server: ns.cloudflare.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.hyperspeed.dpdns.org
+- name: Cloudflare Developers-a
+  server: developers.cloudflare.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.hyperspeed.dpdns.org
+- name: openai-a
+  server: openai.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.hyperspeed.dpdns.org
+- name: whatismyip-a
+  server: www.whatismyip.net
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.hyperspeed.dpdns.org
+- name: npmjs-a
+  server: www.npmjs.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.hyperspeed.dpdns.org
+- name: Cdnjs-a
+  server: cdnjs.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.hyperspeed.dpdns.org
+- name: Udemy-a
+  server: www.udemy.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.hyperspeed.dpdns.org
+- name: Csgo-a
+  server: www.csgo.net
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.hyperspeed.dpdns.org
+- name: 自动优选-b
   server: cf.090227.xyz
   port: 2095
   client-fingerprint: randomized
@@ -42,8 +294,8 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: endorsement-jessica-cap-toilet.trycloudflare.com
-- name: Cloudflare DNS
+      Host: openapi.datecamp.dpdns.org
+- name: Cloudflare DNS-b
   server: cloudflare-dns.com
   port: 2095
   client-fingerprint: randomized
@@ -56,8 +308,260 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi-7.whatcanisay.us.ci
-- name: Cloudflare DNS-1
+      Host: openapi.datecamp.dpdns.org
+- name: Temu-b
+  server: www.temu.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.datecamp.dpdns.org
+- name: Cloudflare Docs-b
+  server: docs.cloudflare.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.datecamp.dpdns.org
+- name: itarmy.com.ua-b
+  server: itarmy.com.ua
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.datecamp.dpdns.org
+- name: Shopify-b
+  server: www.shopify.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.datecamp.dpdns.org
+- name: FBI-b
+  server: www.fbi.gov
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.datecamp.dpdns.org
+- name: WTO-b
+  server: www.wto.org
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.datecamp.dpdns.org
+- name: Epicgames-b
+  server: www.epicgames.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.datecamp.dpdns.org
+- name: Cloudflare Support-b
+  server: support.cloudflare.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.datecamp.dpdns.org
+- name: Cloudflare blog-b
+  server: blog.cloudflare.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.datecamp.dpdns.org
+- name: Cloudflare ns-b
+  server: ns.cloudflare.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.datecamp.dpdns.org
+- name: Cloudflare Developers-b
+  server: developers.cloudflare.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.datecamp.dpdns.org
+- name: openai-b
+  server: openai.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.datecamp.dpdns.org
+- name: whatismyip-b
+  server: www.whatismyip.net
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.datecamp.dpdns.org
+- name: npmjs-b
+  server: www.npmjs.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.datecamp.dpdns.org
+- name: Cdnjs-b
+  server: cdnjs.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.datecamp.dpdns.org
+- name: Udemy-b
+  server: www.udemy.com
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.datecamp.dpdns.org
+- name: Csgo-b
+  server: www.csgo.net
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.datecamp.dpdns.org
+- name: 自动优选-c
+  server: cf.090227.xyz
+  port: 2095
+  client-fingerprint: randomized
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
+  tfo: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: openapi.megaspeec.dpdns.org
+- name: Cloudflare DNS-c
   server: cloudflare-dns.com
   port: 2095
   client-fingerprint: randomized
@@ -70,8 +574,8 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: endorsement-jessica-cap-toilet.trycloudflare.com
-- name: Temu
+      Host: openapi.megaspeec.dpdns.org
+- name: Temu-c
   server: www.temu.com
   port: 2095
   client-fingerprint: randomized
@@ -84,22 +588,8 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi-7.whatcanisay.us.ci
-- name: Temu-1
-  server: www.temu.com
-  port: 2095
-  client-fingerprint: randomized
-  type: vless
-  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
-  tls: false
-  tfo: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: endorsement-jessica-cap-toilet.trycloudflare.com
-- name: Cloudflare Docs
+      Host: openapi.megaspeec.dpdns.org
+- name: Cloudflare Docs-c
   server: docs.cloudflare.com
   port: 2095
   client-fingerprint: randomized
@@ -112,22 +602,8 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi-7.whatcanisay.us.ci
-- name: Cloudflare Docs-1
-  server: docs.cloudflare.com
-  port: 2095
-  client-fingerprint: randomized
-  type: vless
-  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
-  tls: false
-  tfo: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: endorsement-jessica-cap-toilet.trycloudflare.com
-- name: itarmy.com.ua
+      Host: openapi.megaspeec.dpdns.org
+- name: itarmy.com.ua-c
   server: itarmy.com.ua
   port: 2095
   client-fingerprint: randomized
@@ -140,22 +616,8 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi-7.whatcanisay.us.ci
-- name: itarmy.com.ua-1
-  server: itarmy.com.ua
-  port: 2095
-  client-fingerprint: randomized
-  type: vless
-  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
-  tls: false
-  tfo: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: endorsement-jessica-cap-toilet.trycloudflare.com
-- name: Shopify
+      Host: openapi.megaspeec.dpdns.org
+- name: Shopify-c
   server: www.shopify.com
   port: 2095
   client-fingerprint: randomized
@@ -168,22 +630,8 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi-7.whatcanisay.us.ci
-- name: Shopify-1
-  server: www.shopify.com
-  port: 2095
-  client-fingerprint: randomized
-  type: vless
-  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
-  tls: false
-  tfo: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: endorsement-jessica-cap-toilet.trycloudflare.com
-- name: FBI
+      Host: openapi.megaspeec.dpdns.org
+- name: FBI-c
   server: www.fbi.gov
   port: 2095
   client-fingerprint: randomized
@@ -196,22 +644,8 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi-7.whatcanisay.us.ci
-- name: FBI-1
-  server: www.fbi.gov
-  port: 2095
-  client-fingerprint: randomized
-  type: vless
-  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
-  tls: false
-  tfo: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: endorsement-jessica-cap-toilet.trycloudflare.com
-- name: WTO
+      Host: openapi.megaspeec.dpdns.org
+- name: WTO-c
   server: www.wto.org
   port: 2095
   client-fingerprint: randomized
@@ -224,22 +658,8 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi-7.whatcanisay.us.ci
-- name: WTO-1
-  server: www.wto.org
-  port: 2095
-  client-fingerprint: randomized
-  type: vless
-  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
-  tls: false
-  tfo: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: endorsement-jessica-cap-toilet.trycloudflare.com
-- name: Epicgames
+      Host: openapi.megaspeec.dpdns.org
+- name: Epicgames-c
   server: www.epicgames.com
   port: 2095
   client-fingerprint: randomized
@@ -252,22 +672,8 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi-7.whatcanisay.us.ci
-- name: Epicgames-1
-  server: www.epicgames.com
-  port: 2095
-  client-fingerprint: randomized
-  type: vless
-  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
-  tls: false
-  tfo: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: endorsement-jessica-cap-toilet.trycloudflare.com
-- name: Cloudflare Support
+      Host: openapi.megaspeec.dpdns.org
+- name: Cloudflare Support-c
   server: support.cloudflare.com
   port: 2095
   client-fingerprint: randomized
@@ -280,22 +686,8 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi-7.whatcanisay.us.ci
-- name: Cloudflare Support-1
-  server: support.cloudflare.com
-  port: 2095
-  client-fingerprint: randomized
-  type: vless
-  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
-  tls: false
-  tfo: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: endorsement-jessica-cap-toilet.trycloudflare.com
-- name: Cloudflare blog
+      Host: openapi.megaspeec.dpdns.org
+- name: Cloudflare blog-c
   server: blog.cloudflare.com
   port: 2095
   client-fingerprint: randomized
@@ -308,22 +700,8 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi-7.whatcanisay.us.ci
-- name: Cloudflare blog-1
-  server: blog.cloudflare.com
-  port: 2095
-  client-fingerprint: randomized
-  type: vless
-  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
-  tls: false
-  tfo: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: endorsement-jessica-cap-toilet.trycloudflare.com
-- name: Cloudflare ns
+      Host: openapi.megaspeec.dpdns.org
+- name: Cloudflare ns-c
   server: ns.cloudflare.com
   port: 2095
   client-fingerprint: randomized
@@ -336,22 +714,8 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi-7.whatcanisay.us.ci
-- name: Cloudflare ns-1
-  server: ns.cloudflare.com
-  port: 2095
-  client-fingerprint: randomized
-  type: vless
-  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
-  tls: false
-  tfo: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: endorsement-jessica-cap-toilet.trycloudflare.com
-- name: Cloudflare Developers
+      Host: openapi.megaspeec.dpdns.org
+- name: Cloudflare Developers-c
   server: developers.cloudflare.com
   port: 2095
   client-fingerprint: randomized
@@ -364,22 +728,8 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi-7.whatcanisay.us.ci
-- name: Cloudflare Developers-1
-  server: developers.cloudflare.com
-  port: 2095
-  client-fingerprint: randomized
-  type: vless
-  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
-  tls: false
-  tfo: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: endorsement-jessica-cap-toilet.trycloudflare.com
-- name: openai
+      Host: openapi.megaspeec.dpdns.org
+- name: openai-c
   server: openai.com
   port: 2095
   client-fingerprint: randomized
@@ -392,22 +742,8 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi-7.whatcanisay.us.ci
-- name: openai-1
-  server: openai.com
-  port: 2095
-  client-fingerprint: randomized
-  type: vless
-  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
-  tls: false
-  tfo: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: endorsement-jessica-cap-toilet.trycloudflare.com
-- name: whatismyip
+      Host: openapi.megaspeec.dpdns.org
+- name: whatismyip-c
   server: www.whatismyip.net
   port: 2095
   client-fingerprint: randomized
@@ -420,22 +756,8 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi-7.whatcanisay.us.ci
-- name: whatismyip-1
-  server: www.whatismyip.net
-  port: 2095
-  client-fingerprint: randomized
-  type: vless
-  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
-  tls: false
-  tfo: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: endorsement-jessica-cap-toilet.trycloudflare.com
-- name: npmjs
+      Host: openapi.megaspeec.dpdns.org
+- name: npmjs-c
   server: www.npmjs.com
   port: 2095
   client-fingerprint: randomized
@@ -448,22 +770,8 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi-7.whatcanisay.us.ci
-- name: npmjs-1
-  server: www.npmjs.com
-  port: 2095
-  client-fingerprint: randomized
-  type: vless
-  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
-  tls: false
-  tfo: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: endorsement-jessica-cap-toilet.trycloudflare.com
-- name: Cdnjs
+      Host: openapi.megaspeec.dpdns.org
+- name: Cdnjs-c
   server: cdnjs.com
   port: 2095
   client-fingerprint: randomized
@@ -476,22 +784,8 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi-7.whatcanisay.us.ci
-- name: Cdnjs-1
-  server: cdnjs.com
-  port: 2095
-  client-fingerprint: randomized
-  type: vless
-  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
-  tls: false
-  tfo: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: endorsement-jessica-cap-toilet.trycloudflare.com
-- name: Udemy
+      Host: openapi.megaspeec.dpdns.org
+- name: Udemy-c
   server: www.udemy.com
   port: 2095
   client-fingerprint: randomized
@@ -504,22 +798,8 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi-7.whatcanisay.us.ci
-- name: Udemy-1
-  server: www.udemy.com
-  port: 2095
-  client-fingerprint: randomized
-  type: vless
-  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
-  tls: false
-  tfo: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: endorsement-jessica-cap-toilet.trycloudflare.com
-- name: Csgo
+      Host: openapi.megaspeec.dpdns.org
+- name: Csgo-c
   server: www.csgo.net
   port: 2095
   client-fingerprint: randomized
@@ -532,386 +812,695 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi-7.whatcanisay.us.ci
-- name: Csgo-1
-  server: www.csgo.net
-  port: 2095
-  client-fingerprint: randomized
-  type: vless
-  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
-  tls: false
-  tfo: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: endorsement-jessica-cap-toilet.trycloudflare.com
+      Host: openapi.megaspeec.dpdns.org
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
   - DIRECT
-  - 自动优选
-  - 自动优选-1
-  - Cloudflare DNS
-  - Cloudflare DNS-1
-  - Temu
-  - Temu-1
-  - Cloudflare Docs
-  - Cloudflare Docs-1
-  - itarmy.com.ua
-  - itarmy.com.ua-1
-  - Shopify
-  - Shopify-1
-  - FBI
-  - FBI-1
-  - WTO
-  - WTO-1
-  - Epicgames
-  - Epicgames-1
-  - Cloudflare Support
-  - Cloudflare Support-1
-  - Cloudflare blog
-  - Cloudflare blog-1
-  - Cloudflare ns
-  - Cloudflare ns-1
-  - Cloudflare Developers
-  - Cloudflare Developers-1
-  - openai
-  - openai-1
-  - whatismyip
-  - whatismyip-1
-  - npmjs
-  - npmjs-1
-  - Cdnjs
-  - Cdnjs-1
-  - Udemy
-  - Udemy-1
-  - Csgo
-  - Csgo-1
+  - 自动优选-a
+  - Cloudflare DNS-a
+  - Temu-a
+  - Cloudflare Docs-a
+  - itarmy.com.ua-a
+  - Shopify-a
+  - FBI-a
+  - WTO-a
+  - Epicgames-a
+  - Cloudflare Support-a
+  - Cloudflare blog-a
+  - Cloudflare ns-a
+  - Cloudflare Developers-a
+  - openai-a
+  - whatismyip-a
+  - npmjs-a
+  - Cdnjs-a
+  - Udemy-a
+  - Csgo-a
+  - 自动优选-b
+  - Cloudflare DNS-b
+  - Temu-b
+  - Cloudflare Docs-b
+  - itarmy.com.ua-b
+  - Shopify-b
+  - FBI-b
+  - WTO-b
+  - Epicgames-b
+  - Cloudflare Support-b
+  - Cloudflare blog-b
+  - Cloudflare ns-b
+  - Cloudflare Developers-b
+  - openai-b
+  - whatismyip-b
+  - npmjs-b
+  - Cdnjs-b
+  - Udemy-b
+  - Csgo-b
+  - 自动优选-c
+  - Cloudflare DNS-c
+  - Temu-c
+  - Cloudflare Docs-c
+  - itarmy.com.ua-c
+  - Shopify-c
+  - FBI-c
+  - WTO-c
+  - Epicgames-c
+  - Cloudflare Support-c
+  - Cloudflare blog-c
+  - Cloudflare ns-c
+  - Cloudflare Developers-c
+  - openai-c
+  - whatismyip-c
+  - npmjs-c
+  - Cdnjs-c
+  - Udemy-c
+  - Csgo-c
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 自动优选
-  - 自动优选-1
-  - Cloudflare DNS
-  - Cloudflare DNS-1
-  - Temu
-  - Temu-1
-  - Cloudflare Docs
-  - Cloudflare Docs-1
-  - itarmy.com.ua
-  - itarmy.com.ua-1
-  - Shopify
-  - Shopify-1
-  - FBI
-  - FBI-1
-  - WTO
-  - WTO-1
-  - Epicgames
-  - Epicgames-1
-  - Cloudflare Support
-  - Cloudflare Support-1
-  - Cloudflare blog
-  - Cloudflare blog-1
-  - Cloudflare ns
-  - Cloudflare ns-1
-  - Cloudflare Developers
-  - Cloudflare Developers-1
-  - openai
-  - openai-1
-  - whatismyip
-  - whatismyip-1
-  - npmjs
-  - npmjs-1
-  - Cdnjs
-  - Cdnjs-1
-  - Udemy
-  - Udemy-1
-  - Csgo
-  - Csgo-1
+  - 自动优选-a
+  - Cloudflare DNS-a
+  - Temu-a
+  - Cloudflare Docs-a
+  - itarmy.com.ua-a
+  - Shopify-a
+  - FBI-a
+  - WTO-a
+  - Epicgames-a
+  - Cloudflare Support-a
+  - Cloudflare blog-a
+  - Cloudflare ns-a
+  - Cloudflare Developers-a
+  - openai-a
+  - whatismyip-a
+  - npmjs-a
+  - Cdnjs-a
+  - Udemy-a
+  - Csgo-a
+  - 自动优选-b
+  - Cloudflare DNS-b
+  - Temu-b
+  - Cloudflare Docs-b
+  - itarmy.com.ua-b
+  - Shopify-b
+  - FBI-b
+  - WTO-b
+  - Epicgames-b
+  - Cloudflare Support-b
+  - Cloudflare blog-b
+  - Cloudflare ns-b
+  - Cloudflare Developers-b
+  - openai-b
+  - whatismyip-b
+  - npmjs-b
+  - Cdnjs-b
+  - Udemy-b
+  - Csgo-b
+  - 自动优选-c
+  - Cloudflare DNS-c
+  - Temu-c
+  - Cloudflare Docs-c
+  - itarmy.com.ua-c
+  - Shopify-c
+  - FBI-c
+  - WTO-c
+  - Epicgames-c
+  - Cloudflare Support-c
+  - Cloudflare blog-c
+  - Cloudflare ns-c
+  - Cloudflare Developers-c
+  - openai-c
+  - whatismyip-c
+  - npmjs-c
+  - Cdnjs-c
+  - Udemy-c
+  - Csgo-c
 - name: 🌍 国外媒体
   type: select
   proxies:
   - 🚀 节点选择
   - ♻️ 自动选择
   - 🎯 全球直连
-  - 自动优选
-  - 自动优选-1
-  - Cloudflare DNS
-  - Cloudflare DNS-1
-  - Temu
-  - Temu-1
-  - Cloudflare Docs
-  - Cloudflare Docs-1
-  - itarmy.com.ua
-  - itarmy.com.ua-1
-  - Shopify
-  - Shopify-1
-  - FBI
-  - FBI-1
-  - WTO
-  - WTO-1
-  - Epicgames
-  - Epicgames-1
-  - Cloudflare Support
-  - Cloudflare Support-1
-  - Cloudflare blog
-  - Cloudflare blog-1
-  - Cloudflare ns
-  - Cloudflare ns-1
-  - Cloudflare Developers
-  - Cloudflare Developers-1
-  - openai
-  - openai-1
-  - whatismyip
-  - whatismyip-1
-  - npmjs
-  - npmjs-1
-  - Cdnjs
-  - Cdnjs-1
-  - Udemy
-  - Udemy-1
-  - Csgo
-  - Csgo-1
+  - 自动优选-a
+  - Cloudflare DNS-a
+  - Temu-a
+  - Cloudflare Docs-a
+  - itarmy.com.ua-a
+  - Shopify-a
+  - FBI-a
+  - WTO-a
+  - Epicgames-a
+  - Cloudflare Support-a
+  - Cloudflare blog-a
+  - Cloudflare ns-a
+  - Cloudflare Developers-a
+  - openai-a
+  - whatismyip-a
+  - npmjs-a
+  - Cdnjs-a
+  - Udemy-a
+  - Csgo-a
+  - 自动优选-b
+  - Cloudflare DNS-b
+  - Temu-b
+  - Cloudflare Docs-b
+  - itarmy.com.ua-b
+  - Shopify-b
+  - FBI-b
+  - WTO-b
+  - Epicgames-b
+  - Cloudflare Support-b
+  - Cloudflare blog-b
+  - Cloudflare ns-b
+  - Cloudflare Developers-b
+  - openai-b
+  - whatismyip-b
+  - npmjs-b
+  - Cdnjs-b
+  - Udemy-b
+  - Csgo-b
+  - 自动优选-c
+  - Cloudflare DNS-c
+  - Temu-c
+  - Cloudflare Docs-c
+  - itarmy.com.ua-c
+  - Shopify-c
+  - FBI-c
+  - WTO-c
+  - Epicgames-c
+  - Cloudflare Support-c
+  - Cloudflare blog-c
+  - Cloudflare ns-c
+  - Cloudflare Developers-c
+  - openai-c
+  - whatismyip-c
+  - npmjs-c
+  - Cdnjs-c
+  - Udemy-c
+  - Csgo-c
 - name: 📲 电报信息
   type: select
   proxies:
   - 🚀 节点选择
   - 🎯 全球直连
-  - 自动优选
-  - 自动优选-1
-  - Cloudflare DNS
-  - Cloudflare DNS-1
-  - Temu
-  - Temu-1
-  - Cloudflare Docs
-  - Cloudflare Docs-1
-  - itarmy.com.ua
-  - itarmy.com.ua-1
-  - Shopify
-  - Shopify-1
-  - FBI
-  - FBI-1
-  - WTO
-  - WTO-1
-  - Epicgames
-  - Epicgames-1
-  - Cloudflare Support
-  - Cloudflare Support-1
-  - Cloudflare blog
-  - Cloudflare blog-1
-  - Cloudflare ns
-  - Cloudflare ns-1
-  - Cloudflare Developers
-  - Cloudflare Developers-1
-  - openai
-  - openai-1
-  - whatismyip
-  - whatismyip-1
-  - npmjs
-  - npmjs-1
-  - Cdnjs
-  - Cdnjs-1
-  - Udemy
-  - Udemy-1
-  - Csgo
-  - Csgo-1
+  - 自动优选-a
+  - Cloudflare DNS-a
+  - Temu-a
+  - Cloudflare Docs-a
+  - itarmy.com.ua-a
+  - Shopify-a
+  - FBI-a
+  - WTO-a
+  - Epicgames-a
+  - Cloudflare Support-a
+  - Cloudflare blog-a
+  - Cloudflare ns-a
+  - Cloudflare Developers-a
+  - openai-a
+  - whatismyip-a
+  - npmjs-a
+  - Cdnjs-a
+  - Udemy-a
+  - Csgo-a
+  - 自动优选-b
+  - Cloudflare DNS-b
+  - Temu-b
+  - Cloudflare Docs-b
+  - itarmy.com.ua-b
+  - Shopify-b
+  - FBI-b
+  - WTO-b
+  - Epicgames-b
+  - Cloudflare Support-b
+  - Cloudflare blog-b
+  - Cloudflare ns-b
+  - Cloudflare Developers-b
+  - openai-b
+  - whatismyip-b
+  - npmjs-b
+  - Cdnjs-b
+  - Udemy-b
+  - Csgo-b
+  - 自动优选-c
+  - Cloudflare DNS-c
+  - Temu-c
+  - Cloudflare Docs-c
+  - itarmy.com.ua-c
+  - Shopify-c
+  - FBI-c
+  - WTO-c
+  - Epicgames-c
+  - Cloudflare Support-c
+  - Cloudflare blog-c
+  - Cloudflare ns-c
+  - Cloudflare Developers-c
+  - openai-c
+  - whatismyip-c
+  - npmjs-c
+  - Cdnjs-c
+  - Udemy-c
+  - Csgo-c
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
   - 🎯 全球直连
   - 🚀 节点选择
-  - 自动优选
-  - 自动优选-1
-  - Cloudflare DNS
-  - Cloudflare DNS-1
-  - Temu
-  - Temu-1
-  - Cloudflare Docs
-  - Cloudflare Docs-1
-  - itarmy.com.ua
-  - itarmy.com.ua-1
-  - Shopify
-  - Shopify-1
-  - FBI
-  - FBI-1
-  - WTO
-  - WTO-1
-  - Epicgames
-  - Epicgames-1
-  - Cloudflare Support
-  - Cloudflare Support-1
-  - Cloudflare blog
-  - Cloudflare blog-1
-  - Cloudflare ns
-  - Cloudflare ns-1
-  - Cloudflare Developers
-  - Cloudflare Developers-1
-  - openai
-  - openai-1
-  - whatismyip
-  - whatismyip-1
-  - npmjs
-  - npmjs-1
-  - Cdnjs
-  - Cdnjs-1
-  - Udemy
-  - Udemy-1
-  - Csgo
-  - Csgo-1
+  - 自动优选-a
+  - Cloudflare DNS-a
+  - Temu-a
+  - Cloudflare Docs-a
+  - itarmy.com.ua-a
+  - Shopify-a
+  - FBI-a
+  - WTO-a
+  - Epicgames-a
+  - Cloudflare Support-a
+  - Cloudflare blog-a
+  - Cloudflare ns-a
+  - Cloudflare Developers-a
+  - openai-a
+  - whatismyip-a
+  - npmjs-a
+  - Cdnjs-a
+  - Udemy-a
+  - Csgo-a
+  - 自动优选-b
+  - Cloudflare DNS-b
+  - Temu-b
+  - Cloudflare Docs-b
+  - itarmy.com.ua-b
+  - Shopify-b
+  - FBI-b
+  - WTO-b
+  - Epicgames-b
+  - Cloudflare Support-b
+  - Cloudflare blog-b
+  - Cloudflare ns-b
+  - Cloudflare Developers-b
+  - openai-b
+  - whatismyip-b
+  - npmjs-b
+  - Cdnjs-b
+  - Udemy-b
+  - Csgo-b
+  - 自动优选-c
+  - Cloudflare DNS-c
+  - Temu-c
+  - Cloudflare Docs-c
+  - itarmy.com.ua-c
+  - Shopify-c
+  - FBI-c
+  - WTO-c
+  - Epicgames-c
+  - Cloudflare Support-c
+  - Cloudflare blog-c
+  - Cloudflare ns-c
+  - Cloudflare Developers-c
+  - openai-c
+  - whatismyip-c
+  - npmjs-c
+  - Cdnjs-c
+  - Udemy-c
+  - Csgo-c
 - name: 🍎 苹果服务
   type: select
   proxies:
   - 🚀 节点选择
   - 🎯 全球直连
-  - 自动优选
-  - 自动优选-1
-  - Cloudflare DNS
-  - Cloudflare DNS-1
-  - Temu
-  - Temu-1
-  - Cloudflare Docs
-  - Cloudflare Docs-1
-  - itarmy.com.ua
-  - itarmy.com.ua-1
-  - Shopify
-  - Shopify-1
-  - FBI
-  - FBI-1
-  - WTO
-  - WTO-1
-  - Epicgames
-  - Epicgames-1
-  - Cloudflare Support
-  - Cloudflare Support-1
-  - Cloudflare blog
-  - Cloudflare blog-1
-  - Cloudflare ns
-  - Cloudflare ns-1
-  - Cloudflare Developers
-  - Cloudflare Developers-1
-  - openai
-  - openai-1
-  - whatismyip
-  - whatismyip-1
-  - npmjs
-  - npmjs-1
-  - Cdnjs
-  - Cdnjs-1
-  - Udemy
-  - Udemy-1
-  - Csgo
-  - Csgo-1
+  - 自动优选-a
+  - Cloudflare DNS-a
+  - Temu-a
+  - Cloudflare Docs-a
+  - itarmy.com.ua-a
+  - Shopify-a
+  - FBI-a
+  - WTO-a
+  - Epicgames-a
+  - Cloudflare Support-a
+  - Cloudflare blog-a
+  - Cloudflare ns-a
+  - Cloudflare Developers-a
+  - openai-a
+  - whatismyip-a
+  - npmjs-a
+  - Cdnjs-a
+  - Udemy-a
+  - Csgo-a
+  - 自动优选-b
+  - Cloudflare DNS-b
+  - Temu-b
+  - Cloudflare Docs-b
+  - itarmy.com.ua-b
+  - Shopify-b
+  - FBI-b
+  - WTO-b
+  - Epicgames-b
+  - Cloudflare Support-b
+  - Cloudflare blog-b
+  - Cloudflare ns-b
+  - Cloudflare Developers-b
+  - openai-b
+  - whatismyip-b
+  - npmjs-b
+  - Cdnjs-b
+  - Udemy-b
+  - Csgo-b
+  - 自动优选-c
+  - Cloudflare DNS-c
+  - Temu-c
+  - Cloudflare Docs-c
+  - itarmy.com.ua-c
+  - Shopify-c
+  - FBI-c
+  - WTO-c
+  - Epicgames-c
+  - Cloudflare Support-c
+  - Cloudflare blog-c
+  - Cloudflare ns-c
+  - Cloudflare Developers-c
+  - openai-c
+  - whatismyip-c
+  - npmjs-c
+  - Cdnjs-c
+  - Udemy-c
+  - Csgo-c
 - name: 📢 谷歌FCM
   type: select
   proxies:
   - 🚀 节点选择
   - 🎯 全球直连
   - ♻️ 自动选择
-  - 自动优选
-  - 自动优选-1
-  - Cloudflare DNS
-  - Cloudflare DNS-1
-  - Temu
-  - Temu-1
-  - Cloudflare Docs
-  - Cloudflare Docs-1
-  - itarmy.com.ua
-  - itarmy.com.ua-1
-  - Shopify
-  - Shopify-1
-  - FBI
-  - FBI-1
-  - WTO
-  - WTO-1
-  - Epicgames
-  - Epicgames-1
-  - Cloudflare Support
-  - Cloudflare Support-1
-  - Cloudflare blog
-  - Cloudflare blog-1
-  - Cloudflare ns
-  - Cloudflare ns-1
-  - Cloudflare Developers
-  - Cloudflare Developers-1
-  - openai
-  - openai-1
-  - whatismyip
-  - whatismyip-1
-  - npmjs
-  - npmjs-1
-  - Cdnjs
-  - Cdnjs-1
-  - Udemy
-  - Udemy-1
-  - Csgo
-  - Csgo-1
+  - 自动优选-a
+  - Cloudflare DNS-a
+  - Temu-a
+  - Cloudflare Docs-a
+  - itarmy.com.ua-a
+  - Shopify-a
+  - FBI-a
+  - WTO-a
+  - Epicgames-a
+  - Cloudflare Support-a
+  - Cloudflare blog-a
+  - Cloudflare ns-a
+  - Cloudflare Developers-a
+  - openai-a
+  - whatismyip-a
+  - npmjs-a
+  - Cdnjs-a
+  - Udemy-a
+  - Csgo-a
+  - 自动优选-b
+  - Cloudflare DNS-b
+  - Temu-b
+  - Cloudflare Docs-b
+  - itarmy.com.ua-b
+  - Shopify-b
+  - FBI-b
+  - WTO-b
+  - Epicgames-b
+  - Cloudflare Support-b
+  - Cloudflare blog-b
+  - Cloudflare ns-b
+  - Cloudflare Developers-b
+  - openai-b
+  - whatismyip-b
+  - npmjs-b
+  - Cdnjs-b
+  - Udemy-b
+  - Csgo-b
+  - 自动优选-c
+  - Cloudflare DNS-c
+  - Temu-c
+  - Cloudflare Docs-c
+  - itarmy.com.ua-c
+  - Shopify-c
+  - FBI-c
+  - WTO-c
+  - Epicgames-c
+  - Cloudflare Support-c
+  - Cloudflare blog-c
+  - Cloudflare ns-c
+  - Cloudflare Developers-c
+  - openai-c
+  - whatismyip-c
+  - npmjs-c
+  - Cdnjs-c
+  - Udemy-c
+  - Csgo-c
 - name: 🎯 全球直连
   type: select
   proxies:
   - DIRECT
   - 🚀 节点选择
   - ♻️ 自动选择
+  - 自动优选-a
+  - Cloudflare DNS-a
+  - Temu-a
+  - Cloudflare Docs-a
+  - itarmy.com.ua-a
+  - Shopify-a
+  - FBI-a
+  - WTO-a
+  - Epicgames-a
+  - Cloudflare Support-a
+  - Cloudflare blog-a
+  - Cloudflare ns-a
+  - Cloudflare Developers-a
+  - openai-a
+  - whatismyip-a
+  - npmjs-a
+  - Cdnjs-a
+  - Udemy-a
+  - Csgo-a
+  - 自动优选-b
+  - Cloudflare DNS-b
+  - Temu-b
+  - Cloudflare Docs-b
+  - itarmy.com.ua-b
+  - Shopify-b
+  - FBI-b
+  - WTO-b
+  - Epicgames-b
+  - Cloudflare Support-b
+  - Cloudflare blog-b
+  - Cloudflare ns-b
+  - Cloudflare Developers-b
+  - openai-b
+  - whatismyip-b
+  - npmjs-b
+  - Cdnjs-b
+  - Udemy-b
+  - Csgo-b
+  - 自动优选-c
+  - Cloudflare DNS-c
+  - Temu-c
+  - Cloudflare Docs-c
+  - itarmy.com.ua-c
+  - Shopify-c
+  - FBI-c
+  - WTO-c
+  - Epicgames-c
+  - Cloudflare Support-c
+  - Cloudflare blog-c
+  - Cloudflare ns-c
+  - Cloudflare Developers-c
+  - openai-c
+  - whatismyip-c
+  - npmjs-c
+  - Cdnjs-c
+  - Udemy-c
+  - Csgo-c
 - name: 🛑 全球拦截
   type: select
   proxies:
   - REJECT
   - DIRECT
+  - 自动优选-a
+  - Cloudflare DNS-a
+  - Temu-a
+  - Cloudflare Docs-a
+  - itarmy.com.ua-a
+  - Shopify-a
+  - FBI-a
+  - WTO-a
+  - Epicgames-a
+  - Cloudflare Support-a
+  - Cloudflare blog-a
+  - Cloudflare ns-a
+  - Cloudflare Developers-a
+  - openai-a
+  - whatismyip-a
+  - npmjs-a
+  - Cdnjs-a
+  - Udemy-a
+  - Csgo-a
+  - 自动优选-b
+  - Cloudflare DNS-b
+  - Temu-b
+  - Cloudflare Docs-b
+  - itarmy.com.ua-b
+  - Shopify-b
+  - FBI-b
+  - WTO-b
+  - Epicgames-b
+  - Cloudflare Support-b
+  - Cloudflare blog-b
+  - Cloudflare ns-b
+  - Cloudflare Developers-b
+  - openai-b
+  - whatismyip-b
+  - npmjs-b
+  - Cdnjs-b
+  - Udemy-b
+  - Csgo-b
+  - 自动优选-c
+  - Cloudflare DNS-c
+  - Temu-c
+  - Cloudflare Docs-c
+  - itarmy.com.ua-c
+  - Shopify-c
+  - FBI-c
+  - WTO-c
+  - Epicgames-c
+  - Cloudflare Support-c
+  - Cloudflare blog-c
+  - Cloudflare ns-c
+  - Cloudflare Developers-c
+  - openai-c
+  - whatismyip-c
+  - npmjs-c
+  - Cdnjs-c
+  - Udemy-c
+  - Csgo-c
 - name: 🍃 应用净化
   type: select
   proxies:
   - REJECT
   - DIRECT
+  - 自动优选-a
+  - Cloudflare DNS-a
+  - Temu-a
+  - Cloudflare Docs-a
+  - itarmy.com.ua-a
+  - Shopify-a
+  - FBI-a
+  - WTO-a
+  - Epicgames-a
+  - Cloudflare Support-a
+  - Cloudflare blog-a
+  - Cloudflare ns-a
+  - Cloudflare Developers-a
+  - openai-a
+  - whatismyip-a
+  - npmjs-a
+  - Cdnjs-a
+  - Udemy-a
+  - Csgo-a
+  - 自动优选-b
+  - Cloudflare DNS-b
+  - Temu-b
+  - Cloudflare Docs-b
+  - itarmy.com.ua-b
+  - Shopify-b
+  - FBI-b
+  - WTO-b
+  - Epicgames-b
+  - Cloudflare Support-b
+  - Cloudflare blog-b
+  - Cloudflare ns-b
+  - Cloudflare Developers-b
+  - openai-b
+  - whatismyip-b
+  - npmjs-b
+  - Cdnjs-b
+  - Udemy-b
+  - Csgo-b
+  - 自动优选-c
+  - Cloudflare DNS-c
+  - Temu-c
+  - Cloudflare Docs-c
+  - itarmy.com.ua-c
+  - Shopify-c
+  - FBI-c
+  - WTO-c
+  - Epicgames-c
+  - Cloudflare Support-c
+  - Cloudflare blog-c
+  - Cloudflare ns-c
+  - Cloudflare Developers-c
+  - openai-c
+  - whatismyip-c
+  - npmjs-c
+  - Cdnjs-c
+  - Udemy-c
+  - Csgo-c
 - name: 🐟 漏网之鱼
   type: select
   proxies:
   - 🚀 节点选择
   - 🎯 全球直连
   - ♻️ 自动选择
-  - 自动优选
-  - 自动优选-1
-  - Cloudflare DNS
-  - Cloudflare DNS-1
-  - Temu
-  - Temu-1
-  - Cloudflare Docs
-  - Cloudflare Docs-1
-  - itarmy.com.ua
-  - itarmy.com.ua-1
-  - Shopify
-  - Shopify-1
-  - FBI
-  - FBI-1
-  - WTO
-  - WTO-1
-  - Epicgames
-  - Epicgames-1
-  - Cloudflare Support
-  - Cloudflare Support-1
-  - Cloudflare blog
-  - Cloudflare blog-1
-  - Cloudflare ns
-  - Cloudflare ns-1
-  - Cloudflare Developers
-  - Cloudflare Developers-1
-  - openai
-  - openai-1
-  - whatismyip
-  - whatismyip-1
-  - npmjs
-  - npmjs-1
-  - Cdnjs
-  - Cdnjs-1
-  - Udemy
-  - Udemy-1
-  - Csgo
-  - Csgo-1
+  - 自动优选-a
+  - Cloudflare DNS-a
+  - Temu-a
+  - Cloudflare Docs-a
+  - itarmy.com.ua-a
+  - Shopify-a
+  - FBI-a
+  - WTO-a
+  - Epicgames-a
+  - Cloudflare Support-a
+  - Cloudflare blog-a
+  - Cloudflare ns-a
+  - Cloudflare Developers-a
+  - openai-a
+  - whatismyip-a
+  - npmjs-a
+  - Cdnjs-a
+  - Udemy-a
+  - Csgo-a
+  - 自动优选-b
+  - Cloudflare DNS-b
+  - Temu-b
+  - Cloudflare Docs-b
+  - itarmy.com.ua-b
+  - Shopify-b
+  - FBI-b
+  - WTO-b
+  - Epicgames-b
+  - Cloudflare Support-b
+  - Cloudflare blog-b
+  - Cloudflare ns-b
+  - Cloudflare Developers-b
+  - openai-b
+  - whatismyip-b
+  - npmjs-b
+  - Cdnjs-b
+  - Udemy-b
+  - Csgo-b
+  - 自动优选-c
+  - Cloudflare DNS-c
+  - Temu-c
+  - Cloudflare Docs-c
+  - itarmy.com.ua-c
+  - Shopify-c
+  - FBI-c
+  - WTO-c
+  - Epicgames-c
+  - Cloudflare Support-c
+  - Cloudflare blog-c
+  - Cloudflare ns-c
+  - Cloudflare Developers-c
+  - openai-c
+  - whatismyip-c
+  - npmjs-c
+  - Cdnjs-c
+  - Udemy-c
+  - Csgo-c
 rules:
 - DOMAIN-SUFFIX,acl4.ssr,🎯 全球直连
 - DOMAIN-SUFFIX,ip6-localhost,🎯 全球直连
