@@ -28,7 +28,7 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi.datecamp.dpdns.org
+      Host: openapi-1.datecamp.dpdns.org
 - name: Cloudflare DNS-b
   server: cloudflare-dns.com
   port: 2095
@@ -42,7 +42,7 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi.datecamp.dpdns.org
+      Host: openapi-1.datecamp.dpdns.org
 - name: Temu-b
   server: www.temu.com
   port: 2095
@@ -56,7 +56,7 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi.datecamp.dpdns.org
+      Host: openapi-1.datecamp.dpdns.org
 - name: Cloudflare Docs-b
   server: docs.cloudflare.com
   port: 2095
@@ -70,7 +70,7 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi.datecamp.dpdns.org
+      Host: openapi-1.datecamp.dpdns.org
 - name: itarmy.com.ua-b
   server: itarmy.com.ua
   port: 2095
@@ -84,7 +84,7 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi.datecamp.dpdns.org
+      Host: openapi-1.datecamp.dpdns.org
 - name: Shopify-b
   server: www.shopify.com
   port: 2095
@@ -98,7 +98,7 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi.datecamp.dpdns.org
+      Host: openapi-1.datecamp.dpdns.org
 - name: FBI-b
   server: www.fbi.gov
   port: 2095
@@ -112,7 +112,7 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi.datecamp.dpdns.org
+      Host: openapi-1.datecamp.dpdns.org
 - name: WTO-b
   server: www.wto.org
   port: 2095
@@ -126,7 +126,7 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi.datecamp.dpdns.org
+      Host: openapi-1.datecamp.dpdns.org
 - name: Epicgames-b
   server: www.epicgames.com
   port: 2095
@@ -140,7 +140,7 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi.datecamp.dpdns.org
+      Host: openapi-1.datecamp.dpdns.org
 - name: Cloudflare Support-b
   server: support.cloudflare.com
   port: 2095
@@ -154,7 +154,7 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi.datecamp.dpdns.org
+      Host: openapi-1.datecamp.dpdns.org
 - name: Cloudflare blog-b
   server: blog.cloudflare.com
   port: 2095
@@ -168,7 +168,7 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi.datecamp.dpdns.org
+      Host: openapi-1.datecamp.dpdns.org
 - name: Cloudflare ns-b
   server: ns.cloudflare.com
   port: 2095
@@ -182,7 +182,7 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi.datecamp.dpdns.org
+      Host: openapi-1.datecamp.dpdns.org
 - name: Cloudflare Developers-b
   server: developers.cloudflare.com
   port: 2095
@@ -196,7 +196,7 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi.datecamp.dpdns.org
+      Host: openapi-1.datecamp.dpdns.org
 - name: openai-b
   server: openai.com
   port: 2095
@@ -210,7 +210,7 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi.datecamp.dpdns.org
+      Host: openapi-1.datecamp.dpdns.org
 - name: whatismyip-b
   server: www.whatismyip.net
   port: 2095
@@ -224,7 +224,7 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi.datecamp.dpdns.org
+      Host: openapi-1.datecamp.dpdns.org
 - name: npmjs-b
   server: www.npmjs.com
   port: 2095
@@ -238,7 +238,7 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi.datecamp.dpdns.org
+      Host: openapi-1.datecamp.dpdns.org
 - name: Cdnjs-b
   server: cdnjs.com
   port: 2095
@@ -252,7 +252,7 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi.datecamp.dpdns.org
+      Host: openapi-1.datecamp.dpdns.org
 - name: Udemy-b
   server: www.udemy.com
   port: 2095
@@ -266,7 +266,7 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi.datecamp.dpdns.org
+      Host: openapi-1.datecamp.dpdns.org
 - name: Csgo-b
   server: www.csgo.net
   port: 2095
@@ -280,7 +280,7 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: openapi.datecamp.dpdns.org
+      Host: openapi-1.datecamp.dpdns.org
 proxy-groups:
 - name: 🚀 节点选择
   type: select
